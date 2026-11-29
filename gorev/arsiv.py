@@ -31,9 +31,9 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import yayinla  # noqa: E402  (git yardimcisi ve depo koku)
 
 KOK = yayinla.KOK
-ARALIK_BAS = "20000101"  # 27.11.2026: patron hedefi 2000'e cekti (once 20200101); yeniden eskiye
+ARALIK_BAS = "20170101"  # 27.11.2026: patron hedefi 2000'e cekti (once 20200101); yeniden eskiye
 #   dogru secildigi icin once 2020-2026 bosluklari dolar, sonra 2019'dan geriye inilir
-ARALIK_SON = "20260917"  # gunluk ozetler 11 Kasim 2026'da basladi; arsiv bunun oncesidir
+ARALIK_SON = "20171231"  # gunluk ozetler 11 Kasim 2026'da basladi; arsiv bunun oncesidir
 # Kullanim sinirina takilan calisma da deneme sayilir (calisma yarida kesilir, kayit dusemez);
 # 18 Kasim'daki ilk elle calistirma boyle kesildi. Bu yuzden sinir 3 degil 5.
 DENEME_SINIRI = 5
@@ -46,7 +46,7 @@ MESGUL_DAKIKA = 40
 # 27.11.2026: "Metni incelenemedi" duzeltmesi. Okunamayan madde iceren arsiv ozeti (ARALIK_BAS -
 # DUZELTME_SON) bir kez yeniden yazilir; durum.json'da gunun kaydina "duzeltme": 1 yazilir. Yeni gunler
 # ve duzeltmeler sirayla secilir (dakikanin tek/ciftine gore once biri; o bos ise oteki).
-DUZELTME_SON = "20261110"  # arsiv ozetlerinin son gunu; sonrasi gunluk rutinindir
+DUZELTME_SON = "20171231"  # arsiv ozetlerinin son gunu; sonrasi gunluk rutinindir
 DUZELTME_IZI = re.compile(r"incelenemedi|incelenememi|dahil edilemedi|dahil edilememi|okunamad|erişilemedi|"
                           r"ulaşılamadı|metni (?:verilmedi|alınamadı|mevcut değil|bulunmuyor|sağlanmadı)", re.I)
 
