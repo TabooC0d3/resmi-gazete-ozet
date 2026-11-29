@@ -46,7 +46,7 @@ MESGUL_DAKIKA = 40
 # 27.11.2026: "Metni incelenemedi" duzeltmesi. Okunamayan madde iceren arsiv ozeti (ARALIK_BAS -
 # DUZELTME_SON) bir kez yeniden yazilir; durum.json'da gunun kaydina "duzeltme": 1 yazilir. Yeni gunler
 # ve duzeltmeler sirayla secilir (dakikanin tek/ciftine gore once biri; o bos ise oteki).
-DUZELTME_SON = "20171231"  # arsiv ozetlerinin son gunu; sonrasi gunluk rutinindir
+DUZELTME_SON = "20000101"  # arsiv ozetlerinin son gunu; sonrasi gunluk rutinindir
 DUZELTME_IZI = re.compile(r"incelenemedi|incelenememi|dahil edilemedi|dahil edilememi|okunamad|erişilemedi|"
                           r"ulaşılamadı|metni (?:verilmedi|alınamadı|mevcut değil|bulunmuyor|sağlanmadı)", re.I)
 
