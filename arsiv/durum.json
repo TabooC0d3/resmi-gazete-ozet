@@ -1,7 +1,12 @@
 {
  "gunler": {
-  "20170901": {
+  "20170831": {
    "deneme": 1,
+   "son": "2026-11-29 22:56"
+  },
+  "20170901": {
+   "deneme": 5,
+   "hata": "sayı bulunamadı (o gün Resmî Gazete yayımlanmamış)",
    "son": "2026-11-29 22:56"
   },
   "20170902": {
